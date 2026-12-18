@@ -1,0 +1,21 @@
+# Arquivos de compilacao
+build/
+.dist/
+
+# Configuracoes de editores
+.vscode/
+.idea/
+
+# Arquivos temporarios e backups
+*.bak
+*.tmp
+*.log
+sdkconfig.old
+
+# Configuracoes privadas locais
+.env
+wifi_config.h
+
+# Arquivos do sistema operacional
+Thumbs.db
+.DS_Store
